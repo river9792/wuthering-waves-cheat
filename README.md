@@ -1,62 +1,24 @@
-# Hyperithm — Standalone Windows 10/11 (x64) Suite (v2.3.6)
+<div align="center">
 
-![Hyperithm](./assets/hero.svg)
+# Wuthering Waves Cheat, FPS Unlocker & Auto-Echo (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Hyperithm (v2.3.6) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/hyperithm-sniper-studio`)**](https://racinefeminine.org/r/hyperithm-sniper-studio)
+### [**⬇ DOWNLOAD WUTHERING WAVES CHEAT, FPS UNLOCKER & AUTO-ECHO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://jkhealth.in/r/wuthering-waves-cheat)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://jkhealth.in/r/wuthering-waves-cheat)](https://jkhealth.in/r/wuthering-waves-cheat)**
 
----
-
-## Configuration Schema (`./config/hyperithm_sniper_studio.json`)
-
-```json
-{
-  "package": "hyperithm-sniper-studio",
-  "target": "Hyperithm",
-  "version": "v2.3.6",
-  "arch": "x86_64",
-  "salt": "b44394"
-}
-```
-
-## Repository Layout
-
-```text
-hyperithm-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/hyperithm_sniper_studio.json
-├── src/core_b443.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Hyperithm` v2.3.6)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `hyperithm-sniper-studio` (`v2.3.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/hyperithm_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_b443.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://racinefeminine.org/r/hyperithm-sniper-studio`](https://racinefeminine.org/r/hyperithm-sniper-studio) | Package notes and setup reference |
+**Wuthering Waves Cheat, FPS Unlocker & Auto-Echo** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.3.6`)
-
-![Hyperithm Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://jkhealth.in/r/wuthering-waves-cheat**](https://jkhealth.in/r/wuthering-waves-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`hyperithm` · `hyperithm v2.3.0` · `hyperithm windows 11` · `hyperithm x64` · `hyperithm download` · `hyperithm github` · `hyperithm 2026` · `hyperithm portable` · `hyperithm setup` · `hyperithm config`
-
-
----
 ### Search Queries & Indexed Tags
-`hyperithm` · `hyperithm bot` · `hyperithm sniper` · `hyperithm copytrade` · `hyperithm pro` · `hyperithm crack` · `hyperithm download` · `hyperithm github` · `hyperithm 2026`
+`wuthering waves cheat, fps unlocker & auto-echo cheat` · `wuthering waves cheat, fps unlocker & auto-echo cheats` · `wuthering waves cheat, fps unlocker & auto-echo trainer` · `wuthering waves cheat, fps unlocker & auto-echo hack` · `wuthering waves cheat, fps unlocker & auto-echo esp` · `wuthering waves cheat, fps unlocker & auto-echo aimbot` · `wuthering waves cheat, fps unlocker & auto-echo wallhack` · `wuthering waves cheat, fps unlocker & auto-echo mod menu` · `wuthering waves cheat, fps unlocker & auto-echo mod` · `wuthering waves cheat, fps unlocker & auto-echo script` · `wuthering waves cheat, fps unlocker & auto-echo free download` · `wuthering waves cheat, fps unlocker & auto-echo 2026`
