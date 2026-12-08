@@ -2,7 +2,7 @@
 
 ![Hyperithm](./assets/hero.svg)
 
-### [**⚡ Hyperithm (v2.3.6) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Hyperithm (v2.3.6) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/hyperithm-sniper-studio`)**](https://racinefeminine.org/r/hyperithm-sniper-studio)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ hyperithm-sniper-studio/
 | **Package** | `hyperithm-sniper-studio` (`v2.3.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/hyperithm_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_b443.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://racinefeminine.org/r/hyperithm-sniper-studio`](https://racinefeminine.org/r/hyperithm-sniper-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ hyperithm-sniper-studio/
 ## Indexed Queries & Topics
 
 `hyperithm` · `hyperithm v2.3.0` · `hyperithm windows 11` · `hyperithm x64` · `hyperithm download` · `hyperithm github` · `hyperithm 2026` · `hyperithm portable` · `hyperithm setup` · `hyperithm config`
+
+
+---
+### Search Queries & Indexed Tags
+`hyperithm` · `hyperithm bot` · `hyperithm sniper` · `hyperithm copytrade` · `hyperithm pro` · `hyperithm crack` · `hyperithm download` · `hyperithm github` · `hyperithm 2026`
